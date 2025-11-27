@@ -280,7 +280,7 @@ nav ul li a:hover::after{
     transition: transform 0.5s, color 0.5s;
 }
 .social-icons a:hover{
-    color: #ff5e00;
+    color: #00b7ff;
     transform: translateY(-5px);
 }
 .btn.btn2{
@@ -339,7 +339,7 @@ nav .fas{
         font-size: 25px;
     }
     nav ul{
-        background: #ec5611;
+        background: #11a7ecff;
         position: fixed;
         top: 0;
         right: -200px;
